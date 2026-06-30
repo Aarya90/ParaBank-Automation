@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Parabank Suite">
+
+    <test name="Parabank Tests">
+        <classes>
+            <class name="parabank.tests.RegisterTest"/>
+            <class name="parabank.tests.LoginTest"/>
+            <class name="parabank.tests.OpenNewAccountTest"/>
+            <class name="parabank.tests.TransferFundTest"/>
+        </classes>
+    </test>
+
+</suite>
